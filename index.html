@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jean Ramirez — Multimedia Creator &amp; Web Developer</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="layout">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside id="sidebar">
+    <button class="sidebar-close" id="sidebar-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <img class="avatar" src="images/Avatar.jpg" alt="Jean Ramirez" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'avatar',textContent:'JR'}))">
+    <div class="name">Jean Ramirez</div>
+    <div class="role">Aspiring Web Developer</div>
+    <hr>
+    <nav aria-label="Main">
+      <!-- data-go = slide number (Home 0, Video 1, Web 2, Graphic 3); data-target = page section -->
+      <button class="pill on" data-go="0"><i class="fa-solid fa-house"></i> Home</button>
+      <button class="pill" data-go="1"><i class="fa-solid fa-circle-play"></i> Video Editing</button>
+      <button class="pill" data-go="2"><i class="fa-solid fa-code"></i> Web Development</button>
+      <button class="pill" data-go="3"><i class="fa-solid fa-paintbrush"></i> Graphic Design</button>
+      <hr>
+      <button class="pill" data-page="about"><i class="fa-solid fa-user"></i> About Me</button>
+      <button class="pill" data-page="projects"><i class="fa-solid fa-folder-open"></i> Projects</button>
+      <button class="pill" data-page="contact"><i class="fa-solid fa-envelope"></i> Contact</button>
+    </nav>
+    <div class="socials">
+      <a href="#" data-social="youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      <a href="#" data-social="facebook" aria-label="Facebook"><i class="fa-brands fa-square-facebook"></i></a>
+      <a href="#" data-social="github" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="#" data-social="linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+    <div class="tag">Create. Edit. Design. Inspire.</div>
+  </aside>
+
+  <!-- ============ MAIN ============ -->
+  <main id="top">
+    <header>
+      <h1><a class="logo" href="#top" data-go="0"><i class="fa-solid fa-code"></i> My <span>Portfolio</span></a></h1>
+      <div class="header-buttons">
+        <button class="btn round menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+        <button class="btn round" id="theme-toggle" aria-label="Switch dark or light theme"><i class="fa-solid fa-moon"></i></button>
+        <a class="btn" href="cv.pdf" download><i class="fa-solid fa-download"></i> Download CV</a>
+      </div>
+    </header>
+
+    <!-- ===== HERO: same size and position for every profession ===== -->
+    <div class="hero" id="hero">
+      <button class="arrow l" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="arrow r" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+
+      <!-- Slide 0: Home -->
+      <div class="slide home on" data-key="home" data-tone="purple">
+        <img class="hero-img" src="images/Avatar.jpg" alt="Jean Ramirez" onerror="this.style.display='none'">
+        <div class="badge"><i class="fa-solid fa-hand"></i> Hello, I'm Jean.</div>
+        <h2>Multimedia Creator &amp; <em>Web Developer</em></h2>
+        <p>I create digital experiences — from clean code and creative visuals to compelling videos.</p>
+        <div class="skills">
+          <button data-go="2"><i class="fa-solid fa-code"></i> Web Development</button>
+          <button data-go="1"><i class="fa-solid fa-clapperboard"></i> Video Editing</button>
+          <button data-go="3"><i class="fa-solid fa-paintbrush"></i> Graphic Design</button>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="#projects"><i class="fa-solid fa-play"></i> Explore My Work <i class="fa-solid fa-arrow-right"></i></a>
+        <a class="btn" href="#" data-page="about"><i class="fa-solid fa-user"></i> About Me</a>
+        </div>
+      </div>
+
+      <!-- Slide 1: Video Editing (purple) -->
+      <div class="slide" data-key="video" data-tone="purple">
+        <img class="hero-img" src="images/VidEditor.png" alt="Jean, Video Editor" onerror="this.style.display='none'">
+        <div class="kicker"><i class="fa-solid fa-clapperboard"></i> Video Editing</div>
+        <h2>Turn Moments into <em>Masterpieces.</em></h2>
+        <p>Bringing stories to life through professional and creative video editing.</p>
+        <ul><li>Smooth Transitions</li><li>Engaging Visuals</li><li>Creative Storytelling</li></ul>
+        <a class="btn" href="#projects-video"><i class="fa-solid fa-play"></i> View My Video Works <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <!-- Slide 2: Web Development (blue) -->
+      <div class="slide" data-key="web" data-tone="blue">
+        <img class="hero-img" src="images/WebDeveloper.png" alt="Jean, Web Developer" onerror="this.style.display='none'">
+        <div class="kicker"><i class="fa-solid fa-code"></i> Web Development</div>
+        <h2>Build Clean, Working <em>Systems.</em></h2>
+        <p>I build functional, responsive web systems with clean code and user-friendly interfaces.</p>
+        <ul><li>Responsive Layouts</li><li>Clean, Readable Code</li><li>Functional Systems</li></ul>
+        <a class="btn" href="#projects-web"><i class="fa-solid fa-code"></i> View My Systems <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <!-- Slide 3: Graphic Design (orange + purple) -->
+      <div class="slide" data-key="design" data-tone="orange">
+        <img class="hero-img" src="images/GraphicDesigner.png" alt="Jean, Graphic Designer" onerror="this.style.display='none'">
+        <div class="kicker"><i class="fa-solid fa-paintbrush"></i> Graphic Design</div>
+        <h2>Design Ideas into <em>Visual Impact.</em></h2>
+        <p>Creating meaningful visuals through creativity, composition, and design.</p>
+        <ul><li>Creative Layouts</li><li>Visual Storytelling</li><li>Branding and Design</li></ul>
+        <a class="btn" href="#projects-design"><i class="fa-solid fa-paintbrush"></i> View My Designs <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="dots"><i class="on"></i><i></i><i></i><i></i></div>
+    </div>
+
+    <!-- ===== ABOUT ===== -->
+
+        <section id="about-teaser" class="teaser">
+      <h3>About Me</h3>
+      <p>I'm Jean, a multimedia creator who combines coding, graphic design and video editing.</p>
+      <button class="btn primary" data-page="about">More about me <i class="fa-solid fa-arrow-right"></i></button>
+    </section>
+    <section id="about">
+      <h3>About Me</h3>
+      <p>I'm Jean, a multimedia creator who combines coding, graphic design and video editing. I'm applying for junior web developer roles. <span class="ph">(Replace this with your own introduction.)</span></p>
+      <div class="about-grid">
+        <div class="box"><h4><i class="fa-solid fa-graduation-cap"></i> Education</h4><p class="ph">Add your school, course and year.</p></div>
+        <div class="box"><h4><i class="fa-solid fa-code"></i> Technical Skills</h4><p class="ph">Add your technical skills.</p></div>
+        <div class="box"><h4><i class="fa-solid fa-clapperboard"></i> Creative Skills</h4><p class="ph">Add your creative skills.</p></div>
+        <div class="box"><h4><i class="fa-solid fa-toolbox"></i> Software &amp; Tools</h4><p class="ph">Add the software and tools you use.</p></div>
+        <div class="box wide"><h4><i class="fa-solid fa-bullseye"></i> Career Objective</h4><p class="ph">Add your career objective.</p></div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS: one separate group each for Web, Video and Graphics ===== -->
+    <section id="projects">
+      <h3>My Projects</h3>
+
+      <!-- Web Development (cards are filled in by script.js) -->
+      <div class="proj-group" id="projects-web">
+        <h4 class="group-title"><i class="fa-solid fa-code"></i> Web Development</h4>
+        <div class="stack" id="stack-web"></div>            <!-- shown on Home -->
+        <div class="works" id="works-web"></div>            <!-- shown when Web Development is selected -->
+      </div>
+
+      <!-- Video Editing (to be built later) -->
+      <div class="proj-group" id="projects-video">
+        <h4 class="group-title"><i class="fa-solid fa-clapperboard"></i> Video Editing</h4>
+        <div class="vshow" id="vshow"></div>
+      </div>
+
+      <!-- Graphic Design (to be built later) -->
+      <div class="proj-group" id="projects-design">
+        <h4 class="group-title"><i class="fa-solid fa-paintbrush"></i> Graphic Design</h4>
+       <div class="vshow gfx" id="gshow"></div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+
+
+
+        <section id="contact-teaser" class="teaser">
+      <h3>Contact</h3>
+      <p>Want to work together?</p>
+      <button class="btn primary" data-page="contact"><i class="fa-solid fa-envelope"></i> Contact me</button>
+    </section>
+    <section id="contact">
+      <h3>Contact</h3>
+      <form id="contact-form" novalidate>
+        <label>Name <input name="name" type="text" autocomplete="name"></label>
+        <label>Email <input name="email" type="email" autocomplete="email"></label>
+        <label>Subject <input name="subject" type="text"></label>
+        <label>Message <textarea name="message" rows="5"></textarea></label>
+        <button class="btn primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+      <a class="btn" href="#" data-social="email"><i class="fa-solid fa-envelope"></i> Email</a>
+      <a class="btn" href="#" data-social="github"><i class="fa-brands fa-github"></i> GitHub</a>
+      <a class="btn" href="#" data-social="linkedin"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+      <a class="btn" href="#" data-social="youtube"><i class="fa-brands fa-youtube"></i> YouTube</a>
+    </section>
+
+    <footer>© Jean Ramirez — Create. Edit. Design. Inspire.</footer>
+  </main>
+</div>
+
+<!-- ===== PROJECT DETAIL MODAL ===== -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button class="modal-close" id="modal-close" aria-label="Close">✕</button>
+    <div class="m-media" id="m-media"></div>
+    <div class="m-body">
+      <small id="m-cat"></small>
+      <h3 id="m-title"></h3>
+      <p id="m-desc"></p>
+      <div class="chips" id="m-chips"></div>
+      <div class="m-links" id="m-links"></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
